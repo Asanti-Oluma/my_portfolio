@@ -11,7 +11,7 @@ const me = {
   email: "olumaasanti143@gmail.com",
   github: "https://github.com/Asanti-Oluma",
   linkedin: "https://linkedin.com/in/asanti-oluma",
-  cv: "/public/CV.pdf", 
+  cv: "/public/cv.pdf", 
   stats: [
     { n: 4, suffix: "+", label: "Projects built" },
     { n: 2, suffix: "", label: "Team projects" },
